@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_63e9d43f3eb94bf7db2ed650c885a4a0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:30px;left:20px;background:rgba(255,255,255,0.95);padding:12px 16px;border-radius:8px;z-index:9999;font-size:12px;border:1px solid #ccc;font-family:Arial;"><b>🚔 Station_A — Real Data Patrol</b><br><br><span style="color:#1ABC9C;font-weight:bold">Step 1</span> Zone_1 — 277 real cases<br><span style="color:#3498DB;font-weight:bold">Step 2</span> Zone_2 — 553 real cases<br><span style="color:#F39C12;font-weight:bold">Step 3</span> Zone_5 — 277 real cases<br><span style="color:#9B59B6;font-weight:bold">Step 4</span> Zone_3 — 294 real cases<br><span style="color:#E74C3C;font-weight:bold">Step 5</span> Zone_4 — 203 real cases<br><br><b>Total: 57.24 km</b></div>
+    <div style="position:fixed;top:10px;left:50%;transform:translateX(-50%);background:rgba(0,0,50,0.85);color:white;padding:8px 18px;border-radius:8px;z-index:9999;font-size:13px;font-weight:bold;">🚔 Station_A — Real Chicago Data | 57.24 km | 2023</div>
+    
+            <div class="folium-map" id="map_63e9d43f3eb94bf7db2ed650c885a4a0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_63e9d43f3eb94bf7db2ed650c885a4a0 = L.map(
+                "map_63e9d43f3eb94bf7db2ed650c885a4a0",
+                {
+                    center: [41.8781, -87.6298],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_030e1d3567b2faa001259eed33947f5c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_030e1d3567b2faa001259eed33947f5c.addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var poly_line_9adf9f2b5ea596448f3cd68ce156734d = L.polyline(
+                [[41.875, -87.625], [41.87098569607942, -87.6742823489278]],
+                {"bubblingMouseEvents": true, "color": "#1ABC9C", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1ABC9C", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            poly_line_9adf9f2b5ea596448f3cd68ce156734d.bindTooltip(
+                `<div>
+                     Step 1: Zone_1 (277 real cases, 4.105 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_9a441bb81f0648881323fd94b9723051 = L.polyline(
+                [[41.87098569607942, -87.6742823489278], [41.730315839898736, -87.60494626723147]],
+                {"bubblingMouseEvents": true, "color": "#3498DB", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3498DB", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            poly_line_9a441bb81f0648881323fd94b9723051.bindTooltip(
+                `<div>
+                     Step 2: Zone_2 (553 real cases, 16.664 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_fefaf9a9eb6f3515bb05e99ed4088a72 = L.polyline(
+                [[41.730315839898736, -87.60494626723147], [41.77207775495307, -87.6921057172852]],
+                {"bubblingMouseEvents": true, "color": "#F39C12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#F39C12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            poly_line_fefaf9a9eb6f3515bb05e99ed4088a72.bindTooltip(
+                `<div>
+                     Step 3: Zone_5 (277 real cases, 8.593 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_120316201ad8ebba77072fe1cf833701 = L.polyline(
+                [[41.77207775495307, -87.6921057172852], [41.93030696595238, -87.77294387289116]],
+                {"bubblingMouseEvents": true, "color": "#9B59B6", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#9B59B6", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            poly_line_120316201ad8ebba77072fe1cf833701.bindTooltip(
+                `<div>
+                     Step 4: Zone_3 (294 real cases, 18.825 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6efc0508141817fec7b9f09426312367 = L.polyline(
+                [[41.93030696595238, -87.77294387289116], [41.98126475627094, -87.68761528905911]],
+                {"bubblingMouseEvents": true, "color": "#E74C3C", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#E74C3C", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            poly_line_6efc0508141817fec7b9f09426312367.bindTooltip(
+                `<div>
+                     Step 5: Zone_4 (203 real cases, 9.049 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_88b96938f94786cb01affa88c9d1bf70 = L.circleMarker(
+                [41.87098569607942, -87.6742823489278],
+                {"bubblingMouseEvents": true, "color": "#1ABC9C", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1ABC9C", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 29, "stroke": true, "weight": 3}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+        var popup_f6bdfc8619371b9214881dde16a99300 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_0f85b378cd7ff8d3142333876189f9c7 = $(`<div id="html_0f85b378cd7ff8d3142333876189f9c7" style="width: 100.0%; height: 100.0%;"><b>Step 1 — Zone_1</b><br>Real Cases: 277<br>Top Crime: Battery<br>Distance: 4.105 km</div>`)[0];
+                popup_f6bdfc8619371b9214881dde16a99300.setContent(html_0f85b378cd7ff8d3142333876189f9c7);
+            
+        
+
+        circle_marker_88b96938f94786cb01affa88c9d1bf70.bindPopup(popup_f6bdfc8619371b9214881dde16a99300)
+        ;
+
+        
+    
+    
+            circle_marker_88b96938f94786cb01affa88c9d1bf70.bindTooltip(
+                `<div>
+                     Step 1: Zone_1 — 277 real cases
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3077bf67c7a3da389e2037564d9e49bd = L.marker(
+                [41.87098569607942, -87.6742823489278],
+                {
+}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var div_icon_82b3910b1debacbfa61fca01a7c60b57 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:bold;color:white;background:#1ABC9C;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid white;\"\u003e1\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+                marker_3077bf67c7a3da389e2037564d9e49bd.setIcon(div_icon_82b3910b1debacbfa61fca01a7c60b57);
+            
+    
+            var circle_marker_76215028be1784dfb2c5189bfd295fa1 = L.circleMarker(
+                [41.730315839898736, -87.60494626723147],
+                {"bubblingMouseEvents": true, "color": "#3498DB", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498DB", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 40, "stroke": true, "weight": 3}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+        var popup_5d70327b88731e11ba428688cdf2de88 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_3d4274ca7ce1a72285b6a658f77322d0 = $(`<div id="html_3d4274ca7ce1a72285b6a658f77322d0" style="width: 100.0%; height: 100.0%;"><b>Step 2 — Zone_2</b><br>Real Cases: 553<br>Top Crime: Battery<br>Distance: 16.174 km</div>`)[0];
+                popup_5d70327b88731e11ba428688cdf2de88.setContent(html_3d4274ca7ce1a72285b6a658f77322d0);
+            
+        
+
+        circle_marker_76215028be1784dfb2c5189bfd295fa1.bindPopup(popup_5d70327b88731e11ba428688cdf2de88)
+        ;
+
+        
+    
+    
+            circle_marker_76215028be1784dfb2c5189bfd295fa1.bindTooltip(
+                `<div>
+                     Step 2: Zone_2 — 553 real cases
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_685dff2a0945e7322d7a712481c067fc = L.marker(
+                [41.730315839898736, -87.60494626723147],
+                {
+}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var div_icon_1a4a458cba421302c119b70e24ae5c84 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:bold;color:white;background:#3498DB;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid white;\"\u003e2\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+                marker_685dff2a0945e7322d7a712481c067fc.setIcon(div_icon_1a4a458cba421302c119b70e24ae5c84);
+            
+    
+            var circle_marker_11a821acf628f299685933e86395b827 = L.circleMarker(
+                [41.77207775495307, -87.6921057172852],
+                {"bubblingMouseEvents": true, "color": "#F39C12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F39C12", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 29, "stroke": true, "weight": 3}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+        var popup_af51ad24f4e6b60d92bdce6a0df4607e = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_1070a6836c1b19721770338f345b449c = $(`<div id="html_1070a6836c1b19721770338f345b449c" style="width: 100.0%; height: 100.0%;"><b>Step 3 — Zone_5</b><br>Real Cases: 277<br>Top Crime: Battery<br>Distance: 12.724 km</div>`)[0];
+                popup_af51ad24f4e6b60d92bdce6a0df4607e.setContent(html_1070a6836c1b19721770338f345b449c);
+            
+        
+
+        circle_marker_11a821acf628f299685933e86395b827.bindPopup(popup_af51ad24f4e6b60d92bdce6a0df4607e)
+        ;
+
+        
+    
+    
+            circle_marker_11a821acf628f299685933e86395b827.bindTooltip(
+                `<div>
+                     Step 3: Zone_5 — 277 real cases
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0a93c110f1bb6a0c81569b5daf855240 = L.marker(
+                [41.77207775495307, -87.6921057172852],
+                {
+}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var div_icon_00cdb26aa57fd43a03a03000475ad89e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:bold;color:white;background:#F39C12;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid white;\"\u003e3\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+                marker_0a93c110f1bb6a0c81569b5daf855240.setIcon(div_icon_00cdb26aa57fd43a03a03000475ad89e);
+            
+    
+            var circle_marker_252f9a67fdf2874796b402cbb3af97ce = L.circleMarker(
+                [41.93030696595238, -87.77294387289116],
+                {"bubblingMouseEvents": true, "color": "#9B59B6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9B59B6", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 29, "stroke": true, "weight": 3}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+        var popup_d5fb825ccf3b034b42716ea919d3dfa7 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_3c1080c52fc0f2c458913cf306ad5c9e = $(`<div id="html_3c1080c52fc0f2c458913cf306ad5c9e" style="width: 100.0%; height: 100.0%;"><b>Step 4 — Zone_3</b><br>Real Cases: 294<br>Top Crime: Battery<br>Distance: 13.702 km</div>`)[0];
+                popup_d5fb825ccf3b034b42716ea919d3dfa7.setContent(html_3c1080c52fc0f2c458913cf306ad5c9e);
+            
+        
+
+        circle_marker_252f9a67fdf2874796b402cbb3af97ce.bindPopup(popup_d5fb825ccf3b034b42716ea919d3dfa7)
+        ;
+
+        
+    
+    
+            circle_marker_252f9a67fdf2874796b402cbb3af97ce.bindTooltip(
+                `<div>
+                     Step 4: Zone_3 — 294 real cases
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_13d8e810714ca86b6e9a486f77cf6526 = L.marker(
+                [41.93030696595238, -87.77294387289116],
+                {
+}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var div_icon_1d95d41819e6ec8e53a3956ac47ceafa = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:bold;color:white;background:#9B59B6;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid white;\"\u003e4\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+                marker_13d8e810714ca86b6e9a486f77cf6526.setIcon(div_icon_1d95d41819e6ec8e53a3956ac47ceafa);
+            
+    
+            var circle_marker_fbae10d7996572618af8d69310d63ecf = L.circleMarker(
+                [41.98126475627094, -87.68761528905911],
+                {"bubblingMouseEvents": true, "color": "#E74C3C", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E74C3C", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 26, "stroke": true, "weight": 3}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+        var popup_fc30bd1c38eae06eab5ee38cc057b910 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_ee8ea92e06d0704a54bda08af8e75a27 = $(`<div id="html_ee8ea92e06d0704a54bda08af8e75a27" style="width: 100.0%; height: 100.0%;"><b>Step 5 — Zone_4</b><br>Real Cases: 203<br>Top Crime: Battery<br>Distance: 12.902 km</div>`)[0];
+                popup_fc30bd1c38eae06eab5ee38cc057b910.setContent(html_ee8ea92e06d0704a54bda08af8e75a27);
+            
+        
+
+        circle_marker_fbae10d7996572618af8d69310d63ecf.bindPopup(popup_fc30bd1c38eae06eab5ee38cc057b910)
+        ;
+
+        
+    
+    
+            circle_marker_fbae10d7996572618af8d69310d63ecf.bindTooltip(
+                `<div>
+                     Step 5: Zone_4 — 203 real cases
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a33bc35daa5de3eabc5094ef568ad71c = L.marker(
+                [41.98126475627094, -87.68761528905911],
+                {
+}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var div_icon_b929ab6232f75658aa500efaf3280f05 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:bold;color:white;background:#E74C3C;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid white;\"\u003e5\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+                marker_a33bc35daa5de3eabc5094ef568ad71c.setIcon(div_icon_b929ab6232f75658aa500efaf3280f05);
+            
+    
+            var marker_4c45cb48d0e55ba6131e8565530e2997 = L.marker(
+                [41.875, -87.625],
+                {
+}
+            ).addTo(map_63e9d43f3eb94bf7db2ed650c885a4a0);
+        
+    
+            var icon_cb5b219a82809e41c56d0ad878e90141 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4bfe4ddddf31e868fa9d09c821d73599 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_05a2c0c2c147a0ed1bf4a94446e72c63 = $(`<div id="html_05a2c0c2c147a0ed1bf4a94446e72c63" style="width: 100.0%; height: 100.0%;"><b>🚔 Station_A</b><br>Chicago South District HQ</div>`)[0];
+                popup_4bfe4ddddf31e868fa9d09c821d73599.setContent(html_05a2c0c2c147a0ed1bf4a94446e72c63);
+            
+        
+
+        marker_4c45cb48d0e55ba6131e8565530e2997.bindPopup(popup_4bfe4ddddf31e868fa9d09c821d73599)
+        ;
+
+        
+    
+    
+            marker_4c45cb48d0e55ba6131e8565530e2997.bindTooltip(
+                `<div>
+                     🚔 Station_A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4c45cb48d0e55ba6131e8565530e2997.setIcon(icon_cb5b219a82809e41c56d0ad878e90141);
+            
+</script>
+</html>
